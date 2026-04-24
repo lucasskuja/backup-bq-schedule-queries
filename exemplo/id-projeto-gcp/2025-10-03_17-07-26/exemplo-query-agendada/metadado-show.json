@@ -1,0 +1,22 @@
+{
+  "dataSourceId": "scheduled_query",
+  "datasetRegion": "us",
+  "destinationDatasetId": "",
+  "disabled": true,
+  "displayName": "exemplo-query-agendada",
+  "emailPreferences": {},
+  "name": "projects/12345/locations/us/transferConfigs/65a76af3-0000-299b-b3af-14223bcd3f92",
+  "params": {
+    "query": "select * from `project.dataset.table`;"
+  },
+  "schedule": "every day 04:00",
+  "scheduleOptions": {},
+  "scheduleOptionsV2": {
+    "timeBasedSchedule": {
+      "schedule": "every day 04:00"
+    }
+  },
+  "state": "FAILED",
+  "updateTime": "2025-09-18T17:28:02.178656Z",
+  "userId": "-8095674139780176599"
+}

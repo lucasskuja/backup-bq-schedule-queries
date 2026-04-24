@@ -1,0 +1,17 @@
+===== Backup de Scheduled Queries pausadas =====
+Projeto: id-projeto-gcp
+Locations: us
+Deletar após backup: true
+Modo mínimo (somente query.sql): false
+Início: 2025-10-03_17-07-26
+
+>>> Verificando location: us
+  [INFO] scheduled_query encontradas em us: 1
+  [BACKUP] (us) exemplo-query-agendada -> id-projeto-gcp/2025-10-03_17-07-26/exemplo-query-agendada
+  [DELETADA] (us) exemplo-query-agendada
+
+Total de consultas pausadas salvas: 0
+Total de consultas deletadas: 0
+Fim: 2025-10-03_17-07-26
+Log gerado: scheduled-queries-marketing-insights/logs/log-2025-10-03_17-07-26.txt
+===== Fim do backup =====
