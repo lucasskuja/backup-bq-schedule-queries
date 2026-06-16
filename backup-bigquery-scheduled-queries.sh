@@ -11,7 +11,7 @@ set -euo pipefail
 
 usage() {
   cat <<'EOF'
-Uso: backup-scheduled-queries.sh <PROJECT_ID> [deletar=true] [status=ativas|pausadas|todas]
+Uso: backup-bigquery-scheduled-queries.sh <PROJECT_ID> [deletar=true] [status=ativas|pausadas|todas]
 
 Variáveis de ambiente:
   BQ_LOCATIONS   Lista de locations separadas por espaço (ex.: "us eu southamerica-east1").

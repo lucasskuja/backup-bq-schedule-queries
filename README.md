@@ -34,13 +34,13 @@ The repository does not currently implement restore, recreation, scheduling orch
 
 ```text
 .
-|-- backup-paused-scheduled-queries.sh
+|-- backup-bigquery-scheduled-queries.sh
 |-- README.md
-`-- exemplo/
+`-- sample-output/
 ```
 
-- `backup-paused-scheduled-queries.sh`: reference implementation
-- `exemplo/`: sample generated output from a previous execution
+- `backup-bigquery-scheduled-queries.sh`: reference implementation
+- `sample-output/`: sample generated output from a previous execution
 
 ## When To Use This Pattern
 
@@ -84,45 +84,45 @@ gcloud services enable bigquerydatatransfer.googleapis.com --project=<PROJECT_ID
 Make the script executable:
 
 ```bash
-chmod +x backup-paused-scheduled-queries.sh
+chmod +x backup-bigquery-scheduled-queries.sh
 ```
 
 Run the backup using the default filter for paused scheduled queries:
 
 ```bash
-./backup-paused-scheduled-queries.sh <PROJECT_ID>
+./backup-bigquery-scheduled-queries.sh <PROJECT_ID>
 ```
 
 Delete transfer configs after backup:
 
 ```bash
-./backup-paused-scheduled-queries.sh <PROJECT_ID> deletar=true
+./backup-bigquery-scheduled-queries.sh <PROJECT_ID> deletar=true
 ```
 
 Filter by status:
 
 ```bash
-./backup-paused-scheduled-queries.sh <PROJECT_ID> status=ativas
-./backup-paused-scheduled-queries.sh <PROJECT_ID> status=pausadas
-./backup-paused-scheduled-queries.sh <PROJECT_ID> status=todas
+./backup-bigquery-scheduled-queries.sh <PROJECT_ID> status=ativas
+./backup-bigquery-scheduled-queries.sh <PROJECT_ID> status=pausadas
+./backup-bigquery-scheduled-queries.sh <PROJECT_ID> status=todas
 ```
 
 Combine options in any order:
 
 ```bash
-./backup-paused-scheduled-queries.sh <PROJECT_ID> deletar=true status=ativas
+./backup-bigquery-scheduled-queries.sh <PROJECT_ID> deletar=true status=ativas
 ```
 
 Override transfer locations:
 
 ```bash
-BQ_LOCATIONS="us eu southamerica-east1" ./backup-paused-scheduled-queries.sh <PROJECT_ID>
+BQ_LOCATIONS="us eu southamerica-east1" ./backup-bigquery-scheduled-queries.sh <PROJECT_ID>
 ```
 
 Enable SQL-only export:
 
 ```bash
-MINIMAL=true ./backup-paused-scheduled-queries.sh <PROJECT_ID>
+MINIMAL=true ./backup-bigquery-scheduled-queries.sh <PROJECT_ID>
 ```
 
 ## Output Contract
@@ -174,7 +174,7 @@ This repository is intentionally simple, but it is structured around reusable be
 
 ## Example Output
 
-The `exemplo/` directory contains a real sample output tree produced by the script so the repository can show the generated artifact structure without introducing synthetic claims.
+The `sample-output/` directory contains a real sample output tree produced by the script so the repository can show the generated artifact structure without introducing synthetic claims.
 
 ## Contributing
 
